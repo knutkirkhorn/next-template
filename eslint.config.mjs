@@ -20,10 +20,16 @@ export default [
 			'consistent-return': ['error'],
 			'no-else-return': ['error'],
 
-			// eslint-plugin-unicorn v80 removed options for this rule.
-			'unicorn/prevent-abbreviations': 'off',
-			'unicorn/name-replacements': 'off',
-			'unicorn/single-line-block-comment-style': 'off',
+			'unicorn/name-replacements': [
+				'error',
+				{
+					allowList: {
+						env: true,
+						db: true,
+						utils: true,
+					},
+				},
+			],
 
 			// `import` is included in the Next.js ESLint config
 			'import/extensions': 'off',

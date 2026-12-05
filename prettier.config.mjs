@@ -1,4 +1,7 @@
-/** @type {import("prettier").Config} */
+/**
+* TODO: move to prettier.config.ts -> See: https://prettier.io/docs/configuration
+@type {import("prettier").Config}
+*/
 export default {
 	arrowParens: 'avoid',
 	bracketSpacing: false,
