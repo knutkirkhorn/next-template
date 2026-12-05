@@ -20,7 +20,7 @@ export default [
 			'consistent-return': ['error'],
 			'no-else-return': ['error'],
 
-			'unicorn/prevent-abbreviations': [
+			'unicorn/name-replacements': [
 				'error',
 				{
 					allowList: {
