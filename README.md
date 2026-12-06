@@ -5,7 +5,7 @@
 ## Usage
 
 ```sh
-npx create-next-app@latest -e https://github.com/knutkirkhorn/next-template
+npx create-next-app@latest -e https://github.com/knutkirkhorn/next-template/tree/main
 ```
 
 ## Run

@@ -4,7 +4,7 @@ import CopyCommandButton from '@/components/copy-button';
 import Header from '@/components/header';
 
 const installCommand =
-	'npx create-next-app@latest -e https://github.com/knutkirkhorn/next-template';
+	'npx create-next-app@latest -e https://github.com/knutkirkhorn/next-template/tree/main';
 
 export default function Home() {
 	return (
