@@ -8,14 +8,14 @@ const installCommand =
 
 export default function Home() {
 	return (
-		<main className="flex min-h-screen flex-col items-center px-16 py-4 bg-background">
+		<main className="bg-background flex min-h-screen flex-col items-center px-16 py-4">
 			<Header />
 			<div className="flex flex-col items-center space-y-4">
-				<h1 className="mb-5 text-foreground text-center text-4xl font-bold">
+				<h1 className="text-foreground mb-5 text-center text-4xl font-bold">
 					Next.js Template
 				</h1>
-				<div className="flex flex-col mt-4">
-					<p className="mb-4 text-foreground">
+				<div className="mt-4 flex flex-col">
+					<p className="text-foreground mb-4">
 						To install the template, run the following command:
 					</p>
 					<CopyCommandButton textToCopy={installCommand} />

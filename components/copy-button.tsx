@@ -23,7 +23,7 @@ export default function CopyCommandButton({textToCopy}: {textToCopy: string}) {
 		<Tooltip>
 			<TooltipTrigger asChild>
 				<Button
-					className="flex h-fit items-center rounded-md bg-secondary p-3 font-mono text-foreground shadow-md hover:cursor-pointer hover:bg-secondary/80"
+					className="bg-secondary text-foreground hover:bg-secondary/80 flex h-fit items-center rounded-md p-3 font-mono shadow-md hover:cursor-pointer"
 					onClick={copyToClipboard}
 				>
 					<div className="m-2">
