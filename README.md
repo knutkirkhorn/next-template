@@ -5,13 +5,13 @@
 ## Usage
 
 ```sh
-npx create-next-app@latest -e https://github.com/knutkirkhorn/next-template/tree/main
+bunx create-next-app@latest -e https://github.com/knutkirkhorn/next-template/tree/main
 ```
 
 ## Run
 
 ```sh
-npm run dev
+bun run dev
 ```
 
 ## Features
