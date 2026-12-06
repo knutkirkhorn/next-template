@@ -10,5 +10,6 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun ci
       - run: bun run lint
+      - run: bunx next typegen
       - run: bun check
       - run: bun fmt --check
